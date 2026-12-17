@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | BigAdNexus</title>
+  <meta name="description" content="Get in touch with BigAdNexus.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo">BigAd<span>Nexus</span></a>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+    <nav class="nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="properties.html">Properties</a></li>
+        <li><a href="blog.html">Blog</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+  <section class="page-hero">
+    <div class="container">
+      <h1>Contact us</h1>
+      <p>Tell us what you are looking for and an agent will get back to you within one working day.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container grid grid-2">
+      <div>
+        <h2>Send us a message</h2>
+        <!-- This form opens the visitor's email app. Swap in a form service later if you want submissions stored. -->
+        <form action="mailto:info@bigadnexus.com" method="post" enctype="text/plain">
+          <div class="field"><label for="name">Name</label><input id="name" name="name" required></div>
+          <div class="field"><label for="email">Email</label><input id="email" name="email" type="email" required></div>
+          <div class="field">
+            <label for="interest">I am interested in</label>
+            <select id="interest" name="interest">
+              <option>Buying</option><option>Renting</option><option>Selling</option><option>Something else</option>
+            </select>
+          </div>
+          <div class="field"><label for="message">Message</label><textarea id="message" name="message"></textarea></div>
+          <button type="submit" class="btn">Send message</button>
+        </form>
+      </div>
+      <div>
+        <h2>Reach us directly</h2>
+        <ul class="contact-list">
+          <li><strong>Email</strong><a href="mailto:info@bigadnexus.com">info@bigadnexus.com</a></li>
+          <li><strong>Phone</strong>+91 00000 00000</li>
+          <li><strong>Office</strong>Your office address, City, PIN</li>
+          <li><strong>Hours</strong>Monday to Saturday, 10am to 7pm</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>BigAdNexus</h4>
+        <p>Helping families and investors buy, sell and rent homes with honest advice and local know-how.</p>
+      </div>
+      <div>
+        <h4>Pages</h4>
+        <ul>
+          <li><a href="properties.html">Properties</a></li>
+          <li><a href="blog.html">Blog</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:info@bigadnexus.com">info@bigadnexus.com</a></li>
+          <li>+91 00000 00000</li>
+          <li>Mon&ndash;Sat, 10am&ndash;7pm</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">&copy; <span id="year"></span> BigAdNexus. All rights reserved.</div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
